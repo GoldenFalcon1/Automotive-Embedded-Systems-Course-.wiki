@@ -1,6 +1,6 @@
-Welcome to the Automotive-Embedded-Systems-Course- wiki!
+**# Welcome to the Automotive-Embedded-Systems-Course- wiki!**
 
-This repository contains automotive embedded systems course for beginners including the following parts:
+## This repository contains automotive embedded systems course for beginners including the following parts:
 
 1. Intro to Embedded Systems 
 
